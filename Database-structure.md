@@ -132,4 +132,4 @@ Field for additional notes of languages/constructions.
 ## Source
 List of grammatical descriptions used for the data collection, with indication of pages with relevant information. 
 
-For the interpretation of the bibliography keys, used in this column, see .bib file in the repository.
+For the interpretation of the bibliography keys, used in this column, see sources.bib file in the repository.
